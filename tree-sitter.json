@@ -8,6 +8,8 @@
       "file-types": [
         "p4"
       ],
+      "highlights": "queries/highlights.scm",
+      "tags": "queries/tags.scm",
       "injection-regex": "^p4$"
     }
   ],
